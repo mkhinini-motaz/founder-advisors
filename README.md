@@ -270,6 +270,6 @@ Issues labelled `good first issue` are a good place to start. Everyone follows t
 
 The board started from [roast-room](https://github.com/nateherkai/roast-room) by Nate Herk (AI Automation Society), MIT licence. Twelve seats (agents and brains) come from it with paths changed, and so do the brain format and the quote checker's logic.
 
-The other 41 new seats (on roast-room's seat template), the advisors, the operating rules, the knowledge files, the evals and the hire skill are new. The board skill (`plugin/board/SKILL.md`) is new, but the build method under `board/references/newroaster/` is copied from roast-room with small edits, and so are some rows of `board/seats/seats.md`. See `LICENSE` for both notices.
+The other 41 new seats (on roast-room's seat template), the advisors, the operating rules, the knowledge files, the evals and the hire skill are new. The board skill (`plugin/board/SKILL.md`) is new, but the build method under `board/references/newroaster/` is copied from roast-room with small edits, and so are some rows of `board/seats/seats.md`. See `LICENSE` for this project's licence and `NOTICE` for roast-room's.
 
 Some knowledge files draw on other public work, credited in each file: Corey Haines's marketingskills (MIT), mukul975/anthropic-cybersecurity-skills (Apache-2.0), Laravel Boost (MIT), vercel-labs/agent-skills, and slavingia's skills (paraphrased).
